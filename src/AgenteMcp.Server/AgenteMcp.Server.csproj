@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <UserSecretsId>agente-mcp-server</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.2.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AgenteMcp.Core\AgenteMcp.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The contracts ship next to the binary, so stdio mode finds them whatever the working directory. -->
+    <None Include="..\..\data\contracts\*.md" LinkBase="data\contracts" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

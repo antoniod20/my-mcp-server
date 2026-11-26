@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AgenteMcp.Core/AgenteMcp.Core.csproj" />
+    <Project Path="src/AgenteMcp.Server/AgenteMcp.Server.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AgenteMcp.Tests/AgenteMcp.Tests.csproj" />
+  </Folder>
+</Solution>
